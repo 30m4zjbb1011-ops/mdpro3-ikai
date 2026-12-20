@@ -1,0 +1,4 @@
+interface:
+  display_name: "MDPro3 异解△实战"
+  short_description: "按 40 或 60 卡牌表规划异解展开、阻抗、后手突破与录像复盘"
+  default_prompt: "使用 $mdpro3-ikai，按我指定的牌表和当前公开场面，判断对手意图、最迟阻抗时点、斩杀路线和失手后的续航。"
